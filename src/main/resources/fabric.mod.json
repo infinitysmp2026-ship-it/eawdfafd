@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "four_elements",
+  "version": "${version}",
+  "name": "Four Elements - Elemental Clash",
+  "description": "A command-controlled cinematic elemental battle between two players.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.fourelements.FourElementsMod"],
+    "client": ["com.fourelements.client.FourElementsClient"]
+  },
+  "mixins": [
+    { "config": "four_elements.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
